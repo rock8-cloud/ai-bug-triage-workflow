@@ -15,7 +15,7 @@
       "dependencies": {
         "@ai-sdk/openai-compatible": "^3.0.31",
         "@bugtriage/shared": "workspace:*",
-        "@chat-adapter/slack": "4.47.0",
+        "@chat-adapter/slack": "4.48.0",
         "@mastra/core": "1.65.0",
         "@mastra/loggers": "1.3.12",
         "@mastra/memory": "1.29.0",
@@ -23,7 +23,7 @@
         "@mastra/pg": "1.40.1",
         "@mastra/rag": "2.8.3",
         "ai": "^7.0.68",
-        "chat": "4.47.0",
+        "chat": "4.48.0",
         "pg": "^8.23.0",
         "zod": "^4.1.13",
       },
@@ -192,13 +192,13 @@
 
     "@bugtriage/web": ["@bugtriage/web@workspace:apps/web"],
 
-    "@chat-adapter/catalog": ["@chat-adapter/catalog@4.47.0", "", {}, "sha512-9Pm8JQX2IYJZWkDNpLla0l32KZEFPRFHlQJbLKqNvIDn4PyhOuvyNAymBHf37WHAx7BSgApAlxZ0C1k8Uo54RQ=="],
+    "@chat-adapter/catalog": ["@chat-adapter/catalog@4.48.0", "", {}, "sha512-nCnX1Dmzm9Olz2u2IQOQw5WzDtovmV4y/3Uo6Ayk/xLrKAHjJE46vsAyENqGweqPhjiNr39HoZ0eNvPyVClIIw=="],
 
     "@chat-adapter/discord": ["@chat-adapter/discord@4.48.0", "", { "dependencies": { "@chat-adapter/shared": "4.48.0", "chat": "4.48.0", "discord-api-types": "^0.38.55", "discord-interactions": "^4.4.0", "discord.js": "^14.25.1" } }, "sha512-G4mHEjmdNnyqafgw0rfDqGbzm7S8rxwEKK/4aFghWX0Iu9w7FEWTgL/RVJTBSUX5uEfpkNs/Dal2EGGic5JLLA=="],
 
-    "@chat-adapter/shared": ["@chat-adapter/shared@4.47.0", "", { "dependencies": { "chat": "4.47.0" } }, "sha512-5KXLVnkLODw0VM4rOD4cfHqYMXGiNPvshBHLNtmNxQnUOuptznOxyOI+NabuZqjfLa5dg8GtjPay7J2ZkuJpHg=="],
+    "@chat-adapter/shared": ["@chat-adapter/shared@4.48.0", "", { "dependencies": { "chat": "4.48.0" } }, "sha512-4zDIU747zIyBN0wzKppnc8oFRvhLAocmTE4q4oXDv36WsABfJn1sy1x5UY8FHogyUnTnmh3lXmfpBZHHWEiSmA=="],
 
-    "@chat-adapter/slack": ["@chat-adapter/slack@4.47.0", "", { "dependencies": { "@chat-adapter/shared": "4.47.0", "@slack/socket-mode": "^2.0.5", "@slack/web-api": "^7.18.0", "chat": "4.47.0" } }, "sha512-Cw8PbMpVGLdrFKtKqNQs3SVM69ns5OoefXv3nleY9lW3aZr482ULznb3bzA6tMn6gnCteEEeQFcPsn55XFVc2Q=="],
+    "@chat-adapter/slack": ["@chat-adapter/slack@4.48.0", "", { "dependencies": { "@chat-adapter/shared": "4.48.0", "@slack/socket-mode": "^2.0.5", "@slack/web-api": "^7.18.0", "chat": "4.48.0" } }, "sha512-+HqzKUihIsrNj9tUmJIcZWvP9aWpP/wiP8h2WoU2HTkUpEzeGeK8DpRrc7e1nl0VQ3DfisBhqzneUngWbq3QGw=="],
 
     "@chat-adapter/teams": ["@chat-adapter/teams@4.48.0", "", { "dependencies": { "@chat-adapter/shared": "4.48.0", "@microsoft/teams.api": "^2.0.14", "@microsoft/teams.apps": "^2.0.14", "@microsoft/teams.cards": "^2.0.14", "@microsoft/teams.graph": "^2.0.14", "@microsoft/teams.graph-endpoints": "^2.0.14", "chat": "4.48.0" } }, "sha512-nIUcmNAkmce5aNWkvJrg6TdZoDdtEKiWJUwwElKRMgbcx2JGOAgX1xkFVok6EiI+x18XeHBEZs+HO4Ef8djVuQ=="],
 
@@ -798,7 +798,7 @@
 
     "character-entities": ["character-entities@2.0.2", "", {}, "sha512-shx7oQ0Awen/BRIdkjkvz54PnEEI/EjwXDSIZp86/KKdbafHh1Df/RYGBhn4hbe2+uKC9FnT5UCEdyPz3ai9hQ=="],
 
-    "chat": ["chat@4.47.0", "", { "dependencies": { "@chat-adapter/catalog": "4.47.0", "@workflow/serde": "4.1.0-beta.2", "mdast-util-to-string": "^4.0.0", "remark-gfm": "^4.0.0", "remark-parse": "^11.0.0", "remark-stringify": "^11.0.0", "remend": "^1.2.1", "unified": "^11.0.5" }, "peerDependencies": { "ai": "^6.0.182 || ^7.0.0", "workflow": "^5.0.0-beta.35", "zod": "^3.0.0 || ^4.0.0" }, "optionalPeers": ["ai", "workflow", "zod"] }, "sha512-cjLPQh+T4Eck6T8lJxxpXM4ZiGYS1N2/DbNguNhb8SN++JI5EAHzZOuBDA21MeUJ3g9Q6Yw4+ulD4K/2Ewe+OA=="],
+    "chat": ["chat@4.48.0", "", { "dependencies": { "@chat-adapter/catalog": "4.48.0", "@workflow/serde": "4.1.0-beta.2", "mdast-util-to-string": "^4.0.0", "remark-gfm": "^4.0.0", "remark-parse": "^11.0.0", "remark-stringify": "^11.0.0", "remend": "^1.2.1", "unified": "^11.0.5" }, "peerDependencies": { "ai": "^6.0.182 || ^7.0.0", "workflow": "^5.0.0-beta.35", "zod": "^3.0.0 || ^4.0.0" }, "optionalPeers": ["ai", "workflow", "zod"] }, "sha512-kt3CgVzwddgTn7v95ldiYboi4boJrMUGh1Vs3lCZ2vPzIKoFf5ZqokZLGfdZ0swIbROLD433rgpL/DgC09Hv9g=="],
 
     "chokidar": ["chokidar@5.0.0", "", { "dependencies": { "readdirp": "^5.0.0" } }, "sha512-TQMmc3w+5AxjpL8iIiwebF73dRDF4fBIieAqGn9RGCWaEVwQ6Fb2cGe31Yns0RRIzii5goJ1Y7xbMwo1TxMplw=="],
 
@@ -1722,18 +1722,6 @@
 
     "@bugtriage/server/typescript": ["typescript@6.0.3", "", { "bin": { "tsc": "bin/tsc", "tsserver": "bin/tsserver" } }, "sha512-y2TvuxSZPDyQakkFRPZHKFm+KKVqIisdg9/CZwm9ftvKXLP8NRWj38/ODjNbr43SsoXqNuAisEf1GdCxqWcdBw=="],
 
-    "@chat-adapter/discord/@chat-adapter/shared": ["@chat-adapter/shared@4.48.0", "", { "dependencies": { "chat": "4.48.0" } }, "sha512-4zDIU747zIyBN0wzKppnc8oFRvhLAocmTE4q4oXDv36WsABfJn1sy1x5UY8FHogyUnTnmh3lXmfpBZHHWEiSmA=="],
-
-    "@chat-adapter/discord/chat": ["chat@4.48.0", "", { "dependencies": { "@chat-adapter/catalog": "4.48.0", "@workflow/serde": "4.1.0-beta.2", "mdast-util-to-string": "^4.0.0", "remark-gfm": "^4.0.0", "remark-parse": "^11.0.0", "remark-stringify": "^11.0.0", "remend": "^1.2.1", "unified": "^11.0.5" }, "peerDependencies": { "ai": "^6.0.182 || ^7.0.0", "workflow": "^5.0.0-beta.35", "zod": "^3.0.0 || ^4.0.0" }, "optionalPeers": ["ai", "workflow", "zod"] }, "sha512-kt3CgVzwddgTn7v95ldiYboi4boJrMUGh1Vs3lCZ2vPzIKoFf5ZqokZLGfdZ0swIbROLD433rgpL/DgC09Hv9g=="],
-
-    "@chat-adapter/teams/@chat-adapter/shared": ["@chat-adapter/shared@4.48.0", "", { "dependencies": { "chat": "4.48.0" } }, "sha512-4zDIU747zIyBN0wzKppnc8oFRvhLAocmTE4q4oXDv36WsABfJn1sy1x5UY8FHogyUnTnmh3lXmfpBZHHWEiSmA=="],
-
-    "@chat-adapter/teams/chat": ["chat@4.48.0", "", { "dependencies": { "@chat-adapter/catalog": "4.48.0", "@workflow/serde": "4.1.0-beta.2", "mdast-util-to-string": "^4.0.0", "remark-gfm": "^4.0.0", "remark-parse": "^11.0.0", "remark-stringify": "^11.0.0", "remend": "^1.2.1", "unified": "^11.0.5" }, "peerDependencies": { "ai": "^6.0.182 || ^7.0.0", "workflow": "^5.0.0-beta.35", "zod": "^3.0.0 || ^4.0.0" }, "optionalPeers": ["ai", "workflow", "zod"] }, "sha512-kt3CgVzwddgTn7v95ldiYboi4boJrMUGh1Vs3lCZ2vPzIKoFf5ZqokZLGfdZ0swIbROLD433rgpL/DgC09Hv9g=="],
-
-    "@chat-adapter/telegram/@chat-adapter/shared": ["@chat-adapter/shared@4.48.0", "", { "dependencies": { "chat": "4.48.0" } }, "sha512-4zDIU747zIyBN0wzKppnc8oFRvhLAocmTE4q4oXDv36WsABfJn1sy1x5UY8FHogyUnTnmh3lXmfpBZHHWEiSmA=="],
-
-    "@chat-adapter/telegram/chat": ["chat@4.48.0", "", { "dependencies": { "@chat-adapter/catalog": "4.48.0", "@workflow/serde": "4.1.0-beta.2", "mdast-util-to-string": "^4.0.0", "remark-gfm": "^4.0.0", "remark-parse": "^11.0.0", "remark-stringify": "^11.0.0", "remend": "^1.2.1", "unified": "^11.0.5" }, "peerDependencies": { "ai": "^6.0.182 || ^7.0.0", "workflow": "^5.0.0-beta.35", "zod": "^3.0.0 || ^4.0.0" }, "optionalPeers": ["ai", "workflow", "zod"] }, "sha512-kt3CgVzwddgTn7v95ldiYboi4boJrMUGh1Vs3lCZ2vPzIKoFf5ZqokZLGfdZ0swIbROLD433rgpL/DgC09Hv9g=="],
-
     "@discordjs/rest/@discordjs/collection": ["@discordjs/collection@2.1.1", "", {}, "sha512-LiSusze9Tc7qF03sLCujF5iZp7K+vRNEDBZ86FT9aQAv3vxMLihUvKvpsCWiQ2DJq1tVckopKm1rxomgNUc9hg=="],
 
     "@discordjs/rest/undici": ["undici@6.29.1", "", {}, "sha512-EvRlUt/QqAEvXdQeRMYUfwOQsfzpDztykrG2owGEE/rBOBoYv9uF39ZzsNDh4lTFHhTr2XOZjKkYgueD12ZmGA=="],
@@ -1997,12 +1985,6 @@
     "@babel/traverse/@babel/types/@babel/helper-string-parser": ["@babel/helper-string-parser@7.29.7", "", {}, "sha512-Pb5ijPrZ89GDH8223L4UP8i6QApWxs04RbPQJTeWDV0/keR2E36MeKnyr6LYmUUvqRRI+Iv87SuF1W6ErINzYw=="],
 
     "@babel/traverse/@babel/types/@babel/helper-validator-identifier": ["@babel/helper-validator-identifier@7.29.7", "", {}, "sha512-qehxGkRj55h/ff8EMaJ+cYhyaKlHIxqYDn682wQD7RNp9UujOQsHog2uS0r2vzr4pW+sXf90NeeayjcNaX3fFg=="],
-
-    "@chat-adapter/discord/chat/@chat-adapter/catalog": ["@chat-adapter/catalog@4.48.0", "", {}, "sha512-nCnX1Dmzm9Olz2u2IQOQw5WzDtovmV4y/3Uo6Ayk/xLrKAHjJE46vsAyENqGweqPhjiNr39HoZ0eNvPyVClIIw=="],
-
-    "@chat-adapter/teams/chat/@chat-adapter/catalog": ["@chat-adapter/catalog@4.48.0", "", {}, "sha512-nCnX1Dmzm9Olz2u2IQOQw5WzDtovmV4y/3Uo6Ayk/xLrKAHjJE46vsAyENqGweqPhjiNr39HoZ0eNvPyVClIIw=="],
-
-    "@chat-adapter/telegram/chat/@chat-adapter/catalog": ["@chat-adapter/catalog@4.48.0", "", {}, "sha512-nCnX1Dmzm9Olz2u2IQOQw5WzDtovmV4y/3Uo6Ayk/xLrKAHjJE46vsAyENqGweqPhjiNr39HoZ0eNvPyVClIIw=="],
 
     "@mastra/client-js/@mastra/core/@ai-sdk/provider-utils-v6": ["@ai-sdk/provider-utils@4.0.66", "", { "dependencies": { "@ai-sdk/provider": "3.0.19", "@standard-schema/spec": "^1.1.0", "eventsource-parser": "^3.0.8", "undici": "^6.28.0" }, "peerDependencies": { "zod": "^3.25.76 || ^4.1.8" } }, "sha512-tITCIYBJlxD4PmDIAI2VXb67yEbWRepvJBJrv2pIY5vMRUta51AFRxLlxm0IexRGdIBGuQ10+ClClZMXtawkbA=="],
 
